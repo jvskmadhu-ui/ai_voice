@@ -1,0 +1,4 @@
+Flask>=3.0,<4.0
+SpeechRecognition>=3.10,<4.0
+pyttsx3>=2.90,<3.0
+waitress>=3.0,<4.0
